@@ -1,10 +1,10 @@
 # Bài làm Applied AI
 
-Họ tên:
-Mã sinh viên:
-Lớp:
-Repository:
-Công cụ AI đã dùng (ví dụ ChatGPT, Gemini, Claude, Copilot):
+Họ tên: Phạm Thanh Phong
+Mã sinh viên: N24DTCN120
+Lớp: HCM-KS24-CNTT1
+Repository: https://github.com/PhamThanhPhongPN/HCM-KS24-CNTT1_AppliedAI_DanhGiaNangLuc.git
+Công cụ AI đã dùng (ví dụ ChatGPT, Gemini, Claude, Copilot): Gemini Neon
 
 ## 1. Nhật ký dùng AI (Mục 4.4 – tối thiểu 5 dòng, mỗi dòng đủ 4 cột)
 
